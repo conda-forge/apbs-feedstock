@@ -23,7 +23,7 @@ libblas:
 libcblas:
 - 3.9.* *netlib
 libintl_devel:
-- '0.25'
+- '1'
 liblapack:
 - 3.9.* *netlib
 macos_machine:
